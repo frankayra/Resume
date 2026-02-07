@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Francisco Octavio Ayra Cáceres – Resume</title>
+
+    <!-- Allow browser auto-translation -->
+    <meta name="google" content="notranslate">
+
+    <style>
+        :root {
+            --primary: #000;
+            --secondary: #666;
+            --bg: #ffffff;
+            --accent: #000;
+        }
+
+        * {
+            box-sizing: border-box;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI",
+                Roboto, Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+        }
+
+        body {
+            margin: 0;
+            background: var(--bg);
+            color: var(--primary);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 40px;
+        }
+
+        .container {
+            max-width: 420px;
+            width: 100%;
+            text-align: center;
+        }
+
+        img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 24px;
+        }
+
+        h1 {
+            font-size: 2rem;
+            margin: 0 0 12px;
+            font-weight: 600;
+        }
+
+        .roles {
+            font-size: 0.95rem;
+            color: var(--secondary);
+            line-height: 1.6;
+            margin-bottom: 32px;
+        }
+
+        .download-btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            padding: 14px 28px;
+            border: 1px solid var(--accent);
+            background: transparent;
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 500;
+            cursor: pointer;
+            text-decoration: none;
+            position: relative;
+            overflow: hidden;
+            transition: color 0.3s ease;
+        }
+
+        .download-btn::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: var(--accent);
+            transform: translateX(-100%);
+            transition: transform 0.3s ease;
+            z-index: -1;
+        }
+
+        .download-btn:hover {
+            color: #fff;
+        }
+
+        .download-btn:hover::before {
+            transform: translateX(0);
+        }
+
+        footer {
+            margin-top: 40px;
+            font-size: 0.75rem;
+            color: #aaa;
+        }
+    </style>
+</head>
+
+<body>
+    <main class="container">
+        <img src="profile.jpg" alt="Profile photo of Francisco Octavio Ayra Cáceres" />
+
+        <h1>Francisco Octavio Ayra Cáceres</h1>
+
+        <div class="roles">
+            Computer Scientist<br />
+            Software & AI Engineer<br />
+            Full-Stack Web Developer
+        </div>
+
+        <a class="download-btn" href="resume.pdf" download>
+            Download Resume (PDF)
+        </a>
+
+        <footer>
+            © 2026 Francisco Octavio Ayra Cáceres. All rights reserved.
+        </footer>
+    </main>
+</body>
+
+</html>
