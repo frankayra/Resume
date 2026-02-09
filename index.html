@@ -122,9 +122,13 @@
         </a>
 
         <footer>
-            © 2026 Francisco Octavio Ayra Cáceres. All rights reserved.
+            © <span id="current-year"></span> Francisco Octavio Ayra Cáceres. All rights reserved.
         </footer>
     </main>
 </body>
+<script>
+    // Set current year in footer
+    document.getElementById("current-year").textContent = new Date().getFullYear();
+</script>
 
 </html>
